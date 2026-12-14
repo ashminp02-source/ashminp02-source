@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi, I'm Ashmin 👋
 
 M.Tech student in **Safety Engineering & Analytics** at IIT Kharagpur.
 I build machine-learning tools for **industrial and occupational safety**: computer vision for PPE compliance, NLP for incident reports, and data-driven risk assessment.
